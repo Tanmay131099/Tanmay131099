@@ -1,16 +1,15 @@
-## Hi there 👋
+## 🔥 Featured Projects
 
-<!--
-**Tanmay131099/Tanmay131099** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📦 Kubernetes Multi-Tier Deployment
+- Deployed multi-tier application on Minikube
+- Used ConfigMaps, Secrets, PVC, and HPA
+- Implemented health checks and monitoring
 
-Here are some ideas to get you started:
+### ⚡ CI/CD Pipeline with Jenkins
+- Built automated CI/CD pipeline using Jenkins
+- Integrated GitHub and Docker for deployment automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📊 Network Traffic Analysis Tool (Python)
+- Developed real-time network traffic monitoring system
+- Implemented volume analysis and 80% threshold alert mechanism
+- Optimized performance by identifying bottlenecks
